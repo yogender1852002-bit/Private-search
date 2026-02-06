@@ -47,3 +47,18 @@
   </script>
 </body>
 </html>
+<script>
+  const SECRET = "open@789#";
+
+  document.getElementById("q").addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+      const val = this.value.trim();
+      if (val === SECRET) {
+        window.location.href = "dashboard.html";
+      } else {
+        alert("No results found");
+        this.value = "";
+      }
+    }
+  });
+</script>
